@@ -1,0 +1,101 @@
+window,serial,kind,copies,method,strong_block,median_relative_mse_change
+60,0.0,base,0,Balanced NCI,0.914,0.0
+60,0.0,base,0,CART,0.924,0.0
+60,0.0,base,0,Filtered,0.946,0.0
+60,0.0,base,0,Marginal,0.943,0.0
+60,0.0,base,0,NCI,0.914,0.0
+60,0.0,exact,5,Balanced NCI,0.914,0.0
+60,0.0,exact,5,CART,0.924,0.0
+60,0.0,exact,5,Filtered,0.943,0.0
+60,0.0,exact,5,Marginal,0.943,0.0
+60,0.0,exact,5,NCI,0.364,0.06954746607145323
+60,0.0,exact,10,Balanced NCI,0.914,0.0
+60,0.0,exact,10,CART,0.924,0.0
+60,0.0,exact,10,Filtered,0.943,0.0
+60,0.0,exact,10,Marginal,0.943,0.0
+60,0.0,exact,10,NCI,0.188,0.11592538948846864
+60,0.0,near,5,Balanced NCI,0.914,0.0
+60,0.0,near,5,CART,0.911,0.0
+60,0.0,near,5,Filtered,0.938,0.0
+60,0.0,near,5,Marginal,0.939,0.0
+60,0.0,near,5,NCI,0.351,0.07848247512745066
+60,0.0,near,10,Balanced NCI,0.911,0.0
+60,0.0,near,10,CART,0.905,0.0
+60,0.0,near,10,Filtered,0.937,0.0
+60,0.0,near,10,Marginal,0.936,0.0
+60,0.0,near,10,NCI,0.174,0.1202560847590951
+60,0.5,base,0,Balanced NCI,0.872,0.0
+60,0.5,base,0,CART,0.877,0.0
+60,0.5,base,0,Filtered,0.91,0.0
+60,0.5,base,0,Marginal,0.907,0.0
+60,0.5,base,0,NCI,0.872,0.0
+60,0.5,exact,5,Balanced NCI,0.872,0.0
+60,0.5,exact,5,CART,0.877,0.0
+60,0.5,exact,5,Filtered,0.907,0.0
+60,0.5,exact,5,Marginal,0.907,0.0
+60,0.5,exact,5,NCI,0.397,0.024066161031401245
+60,0.5,exact,10,Balanced NCI,0.872,0.0
+60,0.5,exact,10,CART,0.877,0.0
+60,0.5,exact,10,Filtered,0.907,0.0
+60,0.5,exact,10,Marginal,0.907,0.0
+60,0.5,exact,10,NCI,0.244,0.08467576871633076
+60,0.5,near,5,Balanced NCI,0.87,0.0
+60,0.5,near,5,CART,0.864,0.0
+60,0.5,near,5,Filtered,0.899,0.0
+60,0.5,near,5,Marginal,0.899,0.0
+60,0.5,near,5,NCI,0.377,0.04207821054003369
+60,0.5,near,10,Balanced NCI,0.849,0.0
+60,0.5,near,10,CART,0.861,0.0
+60,0.5,near,10,Filtered,0.899,0.0
+60,0.5,near,10,Marginal,0.898,0.0
+60,0.5,near,10,NCI,0.227,0.0890114156965639
+120,0.0,base,0,Balanced NCI,0.962,0.0
+120,0.0,base,0,CART,0.969,0.0
+120,0.0,base,0,Filtered,0.977,0.0
+120,0.0,base,0,Marginal,0.978,0.0
+120,0.0,base,0,NCI,0.962,0.0
+120,0.0,exact,5,Balanced NCI,0.962,0.0
+120,0.0,exact,5,CART,0.969,0.0
+120,0.0,exact,5,Filtered,0.978,0.0
+120,0.0,exact,5,Marginal,0.978,0.0
+120,0.0,exact,5,NCI,0.292,0.11182992851308049
+120,0.0,exact,10,Balanced NCI,0.962,0.0
+120,0.0,exact,10,CART,0.969,0.0
+120,0.0,exact,10,Filtered,0.978,0.0
+120,0.0,exact,10,Marginal,0.978,0.0
+120,0.0,exact,10,NCI,0.09,0.13912550485591735
+120,0.0,near,5,Balanced NCI,0.962,0.0
+120,0.0,near,5,CART,0.964,0.0
+120,0.0,near,5,Filtered,0.978,0.0
+120,0.0,near,5,Marginal,0.977,0.0
+120,0.0,near,5,NCI,0.285,0.1195977284836034
+120,0.0,near,10,Balanced NCI,0.964,0.0
+120,0.0,near,10,CART,0.961,0.0
+120,0.0,near,10,Filtered,0.978,0.0
+120,0.0,near,10,Marginal,0.977,0.0
+120,0.0,near,10,NCI,0.083,0.14072256266175776
+120,0.5,base,0,Balanced NCI,0.941,0.0
+120,0.5,base,0,CART,0.95,0.0
+120,0.5,base,0,Filtered,0.964,0.0
+120,0.5,base,0,Marginal,0.965,0.0
+120,0.5,base,0,NCI,0.941,0.0
+120,0.5,exact,5,Balanced NCI,0.941,0.0
+120,0.5,exact,5,CART,0.95,0.0
+120,0.5,exact,5,Filtered,0.965,0.0
+120,0.5,exact,5,Marginal,0.965,0.0
+120,0.5,exact,5,NCI,0.343,0.09221383818877393
+120,0.5,exact,10,Balanced NCI,0.941,0.0
+120,0.5,exact,10,CART,0.95,0.0
+120,0.5,exact,10,Filtered,0.965,0.0
+120,0.5,exact,10,Marginal,0.965,0.0
+120,0.5,exact,10,NCI,0.142,0.12981479099146698
+120,0.5,near,5,Balanced NCI,0.942,0.0
+120,0.5,near,5,CART,0.939,0.0
+120,0.5,near,5,Filtered,0.965,0.0
+120,0.5,near,5,Marginal,0.965,0.0
+120,0.5,near,5,NCI,0.343,0.09483995397115752
+120,0.5,near,10,Balanced NCI,0.942,0.0
+120,0.5,near,10,CART,0.937,0.0
+120,0.5,near,10,Filtered,0.964,0.0
+120,0.5,near,10,Marginal,0.964,0.0
+120,0.5,near,10,NCI,0.128,0.13416541160762296

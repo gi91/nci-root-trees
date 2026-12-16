@@ -1,0 +1,13 @@
+file,source_url,sha256,series_before_transformations,last_observation
+2026-01-md.csv,https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/monthly/2026-01-md.csv,c74addecd3279b928ab3a968fdc328ec4ada5cb02c98afa98e1ce406207091df,126,12/1/2025
+2026-02-md.csv,https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/monthly/2026-02-md.csv,618fa325fdf4e2d8ec186050e064c99d53d2cfb8f331c4f3966c60b5e17334bd,126,1/1/2026
+2026-03-md.csv,https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/monthly/2026-03-md.csv,630110f3e4ab8a0555453621b829b44dcb6e8694ce10ca9061673f1d123ec205,126,2/1/2026
+2026-04-md.csv,https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/monthly/2026-04-md.csv,5d1b4008d3b4d5cb14883c395e8d1d80750b8b0a4f301e24c91f3f6710621663,126,3/1/2026
+2026-05-md.csv,https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/monthly/2026-05-md.csv,2221763e2bac69955723110c06bc5c39df200a0de246116ca768f50de88ef4d0,126,4/1/2026
+2026-06-md.csv,https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/monthly/2026-06-md.csv,0003e85e0bbf56537223e0beed9bf579e3b13a9f260e366d2d33c6fa7d8662cf,126,5/1/2026
+2026-07-md.csv,https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/monthly/2026-07-md.csv,cf4a3ea21d90ced696df323870025eae7d8512fd6bbf508cc64792318493682f,126,6/1/2026
+2026-08-md.csv,https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/monthly/2026-08-md.csv,32ee2e5d14e3ea6e808b4da2d514efed2688f8f3575bbf624827de42c69ec011,126,7/1/2026
+2026-09-md.csv,https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/monthly/2026-09-md.csv,d6e239038afbdbf4667c2a63c13c942817bc196fedab4355cd7e0d353ecdd65d,126,8/1/2026
+2026-10-md.csv,https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/monthly/2026-10-md.csv,56df9d964f9c846c076a924bad81c3a8ba85f865805c8a564b10c2ffeaaeebfe,126,9/1/2026
+2026-11-md.csv,https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/monthly/2026-11-md.csv,78456359a2be3cf62ccfeb3a9283063fd0865c415a4d8f1b71ab7d70d617f947,126,10/1/2026
+2026-rev-08-md.csv,https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/monthly/2026-rev-08-md.csv,412b5451f32321b597c86b95603f5815ae0bd6e44eb7388e4c415156434ac0a4,126,7/1/2026

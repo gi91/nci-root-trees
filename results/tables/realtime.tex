@@ -1,0 +1,14 @@
+\begin{table}[H]\centering\small
+\caption{Real-time evaluation with FRED-MD vintages, forecast months August 1999 to October 2026. Share of months in which the root changes, and MSFE of pruned trees relative to the autoregression, excluding March--December 2020, against final values (November 2026 vintage) and first releases.}\label{tab:realtime}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccccc}\toprule
+ & & \multicolumn{4}{c}{Share of months the root changes} & \multicolumn{4}{c}{Tree MSFE relative to AR (final / first release)} \\\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+Target & $n$ & CART & Marg. & NCI & Filt. & CART & Marg. & NCI & Filt. \\\midrule
+Inflation & 60 & 0.263 & 0.300 & 0.316 & 0.415 & 1.30 / 1.29 & 1.37 / 1.36 & 1.34 / 1.32 & 1.20 / 1.18 \\
+Inflation & 120 & 0.245 & 0.183 & 0.204 & 0.260 & 1.35 / 1.32 & 1.34 / 1.28 & 1.25 / 1.22 & 1.16 / 1.15 \\
+\addlinespace
+Ind.\ production & 60 & 0.273 & 0.322 & 0.227 & 0.356 & 1.45 / 1.54 & 1.44 / 1.48 & 1.69 / 1.90 & 1.88 / 2.12 \\
+Ind.\ production & 120 & 0.150 & 0.184 & 0.172 & 0.288 & 1.30 / 1.34 & 1.12 / 1.18 & 1.19 / 1.29 & 1.27 / 1.38 \\
+\bottomrule\end{tabular}}
+
+\end{table}

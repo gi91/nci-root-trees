@@ -1,0 +1,21 @@
+\begin{table}[htbp]\centering\small
+\caption{Ten-copy FRED-MD experiments. An economic-group change is measured relative to the same rule fitted to the original panel. NCI-D and Filtered-D use exact deduplication. Near and noisier copies use calibration $\rho_0=0.99$ and $0.95$. The main clustering cutoff is $0.95$. The last columns give median target-level MSE ratios relative to each rule's unperturbed forecast.}
+\label{tab:fred-duplicates}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{rllrrrrrrrrr}\toprule
+ & & & \multicolumn{7}{c}{Group changes (\%)} & \multicolumn{2}{c}{MSE ratio} \\\cmidrule(lr){4-10}\cmidrule(lr){11-12}
+$n$ & Source & Copies & CART & Marg. & NCI & NCI-D & Filt. & Filt.-D & Bal. & NCI & Bal. \\\midrule
+60 & PAYEMS & Exact & 0.00 & 0.00 & 9.75 & 0.00 & 23.30 & 0.00 & 0.00 & 1.005 & 1.000 \\
+60 & PAYEMS & Near & 1.24 & 0.77 & 10.71 & 10.71 & 22.76 & 22.76 & 9.83 & 1.006 & 1.006 \\
+60 & PAYEMS & Noisier & 2.06 & 1.25 & 8.95 & 8.95 & 17.93 & 17.93 & 9.81 & 1.004 & 1.006 \\
+60 & HOUST & Exact & 0.00 & 0.00 & 10.43 & 0.00 & 20.77 & 0.00 & 0.00 & 1.001 & 1.000 \\
+60 & HOUST & Near & 1.58 & 0.81 & 11.44 & 11.44 & 20.76 & 20.76 & 9.88 & 1.005 & 1.002 \\
+60 & HOUST & Noisier & 2.75 & 1.65 & 9.94 & 9.94 & 18.35 & 18.35 & 11.01 & 1.004 & 1.003 \\
+120 & PAYEMS & Exact & 0.00 & 0.00 & 8.94 & 0.00 & 10.95 & 0.00 & 0.00 & 1.000 & 1.000 \\
+120 & PAYEMS & Near & 0.83 & 0.44 & 9.95 & 9.95 & 10.86 & 10.86 & 9.54 & 1.001 & 1.004 \\
+120 & PAYEMS & Noisier & 1.58 & 0.86 & 8.90 & 8.90 & 9.81 & 9.81 & 10.07 & 1.000 & 1.003 \\
+120 & HOUST & Exact & 0.00 & 0.00 & 9.22 & 0.00 & 9.10 & 0.00 & 0.00 & 1.002 & 1.000 \\
+120 & HOUST & Near & 0.89 & 0.53 & 9.91 & 9.91 & 8.69 & 8.69 & 5.41 & 1.003 & 1.002 \\
+120 & HOUST & Noisier & 1.52 & 1.07 & 9.21 & 9.21 & 7.60 & 7.60 & 10.48 & 1.003 & 1.007 \\
+\bottomrule\end{tabular}}
+\end{table}

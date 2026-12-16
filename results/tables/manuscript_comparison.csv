@@ -1,0 +1,568 @@
+table,row,column,manuscript,computed,matches
+sim-copies,60 / 0.0 / Original,4,0.924,0.924,True
+sim-copies,60 / 0.0 / Original,5,0.943,0.943,True
+sim-copies,60 / 0.0 / Original,6,0.914,0.914,True
+sim-copies,60 / 0.0 / Original,7,0.914,0.914,True
+sim-copies,60 / 0.0 / Original,8,0.946,0.946,True
+sim-copies,60 / 0.0 / Original,9,0.946,0.946,True
+sim-copies,60 / 0.0 / Original,10,0.914,0.914,True
+sim-copies,60 / 0.0 / Exact,4,0.924,0.924,True
+sim-copies,60 / 0.0 / Exact,5,0.943,0.943,True
+sim-copies,60 / 0.0 / Exact,6,0.188,0.188,True
+sim-copies,60 / 0.0 / Exact,7,0.914,0.914,True
+sim-copies,60 / 0.0 / Exact,8,0.943,0.943,True
+sim-copies,60 / 0.0 / Exact,9,0.946,0.946,True
+sim-copies,60 / 0.0 / Exact,10,0.914,0.914,True
+sim-copies,60 / 0.0 / Near,4,0.905,0.905,True
+sim-copies,60 / 0.0 / Near,5,0.936,0.936,True
+sim-copies,60 / 0.0 / Near,6,0.174,0.174,True
+sim-copies,60 / 0.0 / Near,7,0.174,0.174,True
+sim-copies,60 / 0.0 / Near,8,0.937,0.937,True
+sim-copies,60 / 0.0 / Near,9,0.937,0.937,True
+sim-copies,60 / 0.0 / Near,10,0.911,0.911,True
+sim-copies,60 / 0.5 / Original,4,0.877,0.877,True
+sim-copies,60 / 0.5 / Original,5,0.907,0.907,True
+sim-copies,60 / 0.5 / Original,6,0.872,0.872,True
+sim-copies,60 / 0.5 / Original,7,0.872,0.872,True
+sim-copies,60 / 0.5 / Original,8,0.910,0.910,True
+sim-copies,60 / 0.5 / Original,9,0.910,0.910,True
+sim-copies,60 / 0.5 / Original,10,0.872,0.872,True
+sim-copies,60 / 0.5 / Exact,4,0.877,0.877,True
+sim-copies,60 / 0.5 / Exact,5,0.907,0.907,True
+sim-copies,60 / 0.5 / Exact,6,0.244,0.244,True
+sim-copies,60 / 0.5 / Exact,7,0.872,0.872,True
+sim-copies,60 / 0.5 / Exact,8,0.907,0.907,True
+sim-copies,60 / 0.5 / Exact,9,0.910,0.910,True
+sim-copies,60 / 0.5 / Exact,10,0.872,0.872,True
+sim-copies,60 / 0.5 / Near,4,0.861,0.861,True
+sim-copies,60 / 0.5 / Near,5,0.898,0.898,True
+sim-copies,60 / 0.5 / Near,6,0.227,0.227,True
+sim-copies,60 / 0.5 / Near,7,0.227,0.227,True
+sim-copies,60 / 0.5 / Near,8,0.899,0.899,True
+sim-copies,60 / 0.5 / Near,9,0.899,0.899,True
+sim-copies,60 / 0.5 / Near,10,0.849,0.849,True
+sim-copies,120 / 0.0 / Original,4,0.969,0.969,True
+sim-copies,120 / 0.0 / Original,5,0.978,0.978,True
+sim-copies,120 / 0.0 / Original,6,0.962,0.962,True
+sim-copies,120 / 0.0 / Original,7,0.962,0.962,True
+sim-copies,120 / 0.0 / Original,8,0.977,0.977,True
+sim-copies,120 / 0.0 / Original,9,0.977,0.977,True
+sim-copies,120 / 0.0 / Original,10,0.962,0.962,True
+sim-copies,120 / 0.0 / Exact,4,0.969,0.969,True
+sim-copies,120 / 0.0 / Exact,5,0.978,0.978,True
+sim-copies,120 / 0.0 / Exact,6,0.090,0.090,True
+sim-copies,120 / 0.0 / Exact,7,0.962,0.962,True
+sim-copies,120 / 0.0 / Exact,8,0.978,0.978,True
+sim-copies,120 / 0.0 / Exact,9,0.977,0.977,True
+sim-copies,120 / 0.0 / Exact,10,0.962,0.962,True
+sim-copies,120 / 0.0 / Near,4,0.961,0.961,True
+sim-copies,120 / 0.0 / Near,5,0.977,0.977,True
+sim-copies,120 / 0.0 / Near,6,0.083,0.083,True
+sim-copies,120 / 0.0 / Near,7,0.083,0.083,True
+sim-copies,120 / 0.0 / Near,8,0.978,0.978,True
+sim-copies,120 / 0.0 / Near,9,0.978,0.978,True
+sim-copies,120 / 0.0 / Near,10,0.964,0.964,True
+sim-copies,120 / 0.5 / Original,4,0.950,0.950,True
+sim-copies,120 / 0.5 / Original,5,0.965,0.965,True
+sim-copies,120 / 0.5 / Original,6,0.941,0.941,True
+sim-copies,120 / 0.5 / Original,7,0.941,0.941,True
+sim-copies,120 / 0.5 / Original,8,0.964,0.964,True
+sim-copies,120 / 0.5 / Original,9,0.964,0.964,True
+sim-copies,120 / 0.5 / Original,10,0.941,0.941,True
+sim-copies,120 / 0.5 / Exact,4,0.950,0.950,True
+sim-copies,120 / 0.5 / Exact,5,0.965,0.965,True
+sim-copies,120 / 0.5 / Exact,6,0.142,0.142,True
+sim-copies,120 / 0.5 / Exact,7,0.941,0.941,True
+sim-copies,120 / 0.5 / Exact,8,0.965,0.965,True
+sim-copies,120 / 0.5 / Exact,9,0.964,0.964,True
+sim-copies,120 / 0.5 / Exact,10,0.941,0.941,True
+sim-copies,120 / 0.5 / Near,4,0.937,0.937,True
+sim-copies,120 / 0.5 / Near,5,0.964,0.964,True
+sim-copies,120 / 0.5 / Near,6,0.128,0.128,True
+sim-copies,120 / 0.5 / Near,7,0.128,0.128,True
+sim-copies,120 / 0.5 / Near,8,0.964,0.964,True
+sim-copies,120 / 0.5 / Near,9,0.964,0.964,True
+sim-copies,120 / 0.5 / Near,10,0.942,0.942,True
+stumps,1985--2026 / 60,3,125,125,True
+stumps,1985--2026 / 60,4,0.228,0.228,True
+stumps,1985--2026 / 60,9,1.068,1.068,True
+stumps,1985--2026 / 60,5,0.192,0.192,True
+stumps,1985--2026 / 60,10,1.000,1.000,True
+stumps,1985--2026 / 60,6,0.226,0.226,True
+stumps,1985--2026 / 60,11,1.000,1.000,True
+stumps,1985--2026 / 60,7,0.319,0.319,True
+stumps,1985--2026 / 60,12,1.005,1.005,True
+stumps,1985--2026 / 60,8,0.232,0.232,True
+stumps,1985--2026 / 60,13,0.998,0.998,True
+stumps,1985--2026 / 60,14,0.00,0.00,True
+stumps,1985--2026 / 120,3,125,125,True
+stumps,1985--2026 / 120,4,0.120,0.120,True
+stumps,1985--2026 / 120,9,1.076,1.076,True
+stumps,1985--2026 / 120,5,0.092,0.092,True
+stumps,1985--2026 / 120,10,1.000,1.000,True
+stumps,1985--2026 / 120,6,0.116,0.116,True
+stumps,1985--2026 / 120,11,1.009,1.009,True
+stumps,1985--2026 / 120,7,0.154,0.154,True
+stumps,1985--2026 / 120,12,1.031,1.031,True
+stumps,1985--2026 / 120,8,0.118,0.118,True
+stumps,1985--2026 / 120,13,1.011,1.011,True
+stumps,1985--2026 / 120,14,0.00,0.00,True
+stumps,Earlier sample / 60,3,124,124,True
+stumps,Earlier sample / 60,4,0.207,0.207,True
+stumps,Earlier sample / 60,9,1.064,1.064,True
+stumps,Earlier sample / 60,5,0.177,0.177,True
+stumps,Earlier sample / 60,10,1.000,1.000,True
+stumps,Earlier sample / 60,6,0.199,0.199,True
+stumps,Earlier sample / 60,11,1.002,1.002,True
+stumps,Earlier sample / 60,7,0.283,0.283,True
+stumps,Earlier sample / 60,12,1.014,1.014,True
+stumps,Earlier sample / 60,8,0.203,0.203,True
+stumps,Earlier sample / 60,13,1.004,1.004,True
+stumps,Earlier sample / 60,14,0.01,0.01,True
+stumps,Earlier sample / 120,3,124,124,True
+stumps,Earlier sample / 120,4,0.102,0.102,True
+stumps,Earlier sample / 120,9,1.038,1.038,True
+stumps,Earlier sample / 120,5,0.073,0.073,True
+stumps,Earlier sample / 120,10,1.000,1.000,True
+stumps,Earlier sample / 120,6,0.115,0.115,True
+stumps,Earlier sample / 120,11,1.011,1.011,True
+stumps,Earlier sample / 120,7,0.147,0.147,True
+stumps,Earlier sample / 120,12,1.008,1.008,True
+stumps,Earlier sample / 120,8,0.123,0.123,True
+stumps,Earlier sample / 120,13,1.007,1.007,True
+stumps,Earlier sample / 120,14,0.00,0.00,True
+fred-duplicates,60 / PAYEMS / Exact,4,0.00,0.00,True
+fred-duplicates,60 / PAYEMS / Exact,5,0.00,0.00,True
+fred-duplicates,60 / PAYEMS / Exact,6,9.75,9.75,True
+fred-duplicates,60 / PAYEMS / Exact,7,0.00,0.00,True
+fred-duplicates,60 / PAYEMS / Exact,8,23.30,23.30,True
+fred-duplicates,60 / PAYEMS / Exact,9,0.00,0.00,True
+fred-duplicates,60 / PAYEMS / Exact,10,0.00,0.00,True
+fred-duplicates,60 / PAYEMS / Exact,11,1.005,1.005,True
+fred-duplicates,60 / PAYEMS / Exact,12,1.000,1.000,True
+fred-duplicates,60 / PAYEMS / Near,4,1.24,1.24,True
+fred-duplicates,60 / PAYEMS / Near,5,0.77,0.77,True
+fred-duplicates,60 / PAYEMS / Near,6,10.71,10.71,True
+fred-duplicates,60 / PAYEMS / Near,7,10.71,10.71,True
+fred-duplicates,60 / PAYEMS / Near,8,22.76,22.76,True
+fred-duplicates,60 / PAYEMS / Near,9,22.76,22.76,True
+fred-duplicates,60 / PAYEMS / Near,10,9.83,9.83,True
+fred-duplicates,60 / PAYEMS / Near,11,1.006,1.006,True
+fred-duplicates,60 / PAYEMS / Near,12,1.006,1.006,True
+fred-duplicates,60 / PAYEMS / Noisier,4,2.06,2.06,True
+fred-duplicates,60 / PAYEMS / Noisier,5,1.25,1.25,True
+fred-duplicates,60 / PAYEMS / Noisier,6,8.95,8.95,True
+fred-duplicates,60 / PAYEMS / Noisier,7,8.95,8.95,True
+fred-duplicates,60 / PAYEMS / Noisier,8,17.93,17.93,True
+fred-duplicates,60 / PAYEMS / Noisier,9,17.93,17.93,True
+fred-duplicates,60 / PAYEMS / Noisier,10,9.81,9.81,True
+fred-duplicates,60 / PAYEMS / Noisier,11,1.004,1.004,True
+fred-duplicates,60 / PAYEMS / Noisier,12,1.006,1.006,True
+fred-duplicates,60 / HOUST / Exact,4,0.00,0.00,True
+fred-duplicates,60 / HOUST / Exact,5,0.00,0.00,True
+fred-duplicates,60 / HOUST / Exact,6,10.43,10.43,True
+fred-duplicates,60 / HOUST / Exact,7,0.00,0.00,True
+fred-duplicates,60 / HOUST / Exact,8,20.77,20.77,True
+fred-duplicates,60 / HOUST / Exact,9,0.00,0.00,True
+fred-duplicates,60 / HOUST / Exact,10,0.00,0.00,True
+fred-duplicates,60 / HOUST / Exact,11,1.001,1.001,True
+fred-duplicates,60 / HOUST / Exact,12,1.000,1.000,True
+fred-duplicates,60 / HOUST / Near,4,1.58,1.58,True
+fred-duplicates,60 / HOUST / Near,5,0.81,0.81,True
+fred-duplicates,60 / HOUST / Near,6,11.44,11.44,True
+fred-duplicates,60 / HOUST / Near,7,11.44,11.44,True
+fred-duplicates,60 / HOUST / Near,8,20.76,20.76,True
+fred-duplicates,60 / HOUST / Near,9,20.76,20.76,True
+fred-duplicates,60 / HOUST / Near,10,9.88,9.88,True
+fred-duplicates,60 / HOUST / Near,11,1.005,1.005,True
+fred-duplicates,60 / HOUST / Near,12,1.002,1.002,True
+fred-duplicates,60 / HOUST / Noisier,4,2.75,2.75,True
+fred-duplicates,60 / HOUST / Noisier,5,1.65,1.65,True
+fred-duplicates,60 / HOUST / Noisier,6,9.94,9.94,True
+fred-duplicates,60 / HOUST / Noisier,7,9.94,9.94,True
+fred-duplicates,60 / HOUST / Noisier,8,18.35,18.35,True
+fred-duplicates,60 / HOUST / Noisier,9,18.35,18.35,True
+fred-duplicates,60 / HOUST / Noisier,10,11.01,11.01,True
+fred-duplicates,60 / HOUST / Noisier,11,1.004,1.004,True
+fred-duplicates,60 / HOUST / Noisier,12,1.003,1.003,True
+fred-duplicates,120 / PAYEMS / Exact,4,0.00,0.00,True
+fred-duplicates,120 / PAYEMS / Exact,5,0.00,0.00,True
+fred-duplicates,120 / PAYEMS / Exact,6,8.94,8.94,True
+fred-duplicates,120 / PAYEMS / Exact,7,0.00,0.00,True
+fred-duplicates,120 / PAYEMS / Exact,8,10.95,10.95,True
+fred-duplicates,120 / PAYEMS / Exact,9,0.00,0.00,True
+fred-duplicates,120 / PAYEMS / Exact,10,0.00,0.00,True
+fred-duplicates,120 / PAYEMS / Exact,11,1.000,1.000,True
+fred-duplicates,120 / PAYEMS / Exact,12,1.000,1.000,True
+fred-duplicates,120 / PAYEMS / Near,4,0.83,0.83,True
+fred-duplicates,120 / PAYEMS / Near,5,0.44,0.44,True
+fred-duplicates,120 / PAYEMS / Near,6,9.95,9.95,True
+fred-duplicates,120 / PAYEMS / Near,7,9.95,9.95,True
+fred-duplicates,120 / PAYEMS / Near,8,10.86,10.86,True
+fred-duplicates,120 / PAYEMS / Near,9,10.86,10.86,True
+fred-duplicates,120 / PAYEMS / Near,10,9.54,9.54,True
+fred-duplicates,120 / PAYEMS / Near,11,1.001,1.001,True
+fred-duplicates,120 / PAYEMS / Near,12,1.004,1.004,True
+fred-duplicates,120 / PAYEMS / Noisier,4,1.58,1.58,True
+fred-duplicates,120 / PAYEMS / Noisier,5,0.86,0.86,True
+fred-duplicates,120 / PAYEMS / Noisier,6,8.90,8.90,True
+fred-duplicates,120 / PAYEMS / Noisier,7,8.90,8.90,True
+fred-duplicates,120 / PAYEMS / Noisier,8,9.81,9.81,True
+fred-duplicates,120 / PAYEMS / Noisier,9,9.81,9.81,True
+fred-duplicates,120 / PAYEMS / Noisier,10,10.07,10.07,True
+fred-duplicates,120 / PAYEMS / Noisier,11,1.000,1.000,True
+fred-duplicates,120 / PAYEMS / Noisier,12,1.003,1.003,True
+fred-duplicates,120 / HOUST / Exact,4,0.00,0.00,True
+fred-duplicates,120 / HOUST / Exact,5,0.00,0.00,True
+fred-duplicates,120 / HOUST / Exact,6,9.22,9.22,True
+fred-duplicates,120 / HOUST / Exact,7,0.00,0.00,True
+fred-duplicates,120 / HOUST / Exact,8,9.10,9.10,True
+fred-duplicates,120 / HOUST / Exact,9,0.00,0.00,True
+fred-duplicates,120 / HOUST / Exact,10,0.00,0.00,True
+fred-duplicates,120 / HOUST / Exact,11,1.002,1.002,True
+fred-duplicates,120 / HOUST / Exact,12,1.000,1.000,True
+fred-duplicates,120 / HOUST / Near,4,0.89,0.89,True
+fred-duplicates,120 / HOUST / Near,5,0.53,0.53,True
+fred-duplicates,120 / HOUST / Near,6,9.91,9.91,True
+fred-duplicates,120 / HOUST / Near,7,9.91,9.91,True
+fred-duplicates,120 / HOUST / Near,8,8.69,8.69,True
+fred-duplicates,120 / HOUST / Near,9,8.69,8.69,True
+fred-duplicates,120 / HOUST / Near,10,5.41,5.41,True
+fred-duplicates,120 / HOUST / Near,11,1.003,1.003,True
+fred-duplicates,120 / HOUST / Near,12,1.002,1.002,True
+fred-duplicates,120 / HOUST / Noisier,4,1.52,1.52,True
+fred-duplicates,120 / HOUST / Noisier,5,1.07,1.07,True
+fred-duplicates,120 / HOUST / Noisier,6,9.21,9.21,True
+fred-duplicates,120 / HOUST / Noisier,7,9.21,9.21,True
+fred-duplicates,120 / HOUST / Noisier,8,7.60,7.60,True
+fred-duplicates,120 / HOUST / Noisier,9,7.60,7.60,True
+fred-duplicates,120 / HOUST / Noisier,10,10.48,10.48,True
+fred-duplicates,120 / HOUST / Noisier,11,1.003,1.003,True
+fred-duplicates,120 / HOUST / Noisier,12,1.007,1.007,True
+clusters,60 / HOUST / 0.99,4,0.940,0.940,True
+clusters,60 / HOUST / 0.99,5,0.894,0.894,True
+clusters,60 / HOUST / 0.99,6,1.4,1.4,True
+clusters,60 / HOUST / 0.99,7,13.9,13.9,True
+clusters,60 / HOUST / 0.99,8,7.9,7.9,True
+clusters,60 / HOUST / 0.99,9,1.0,1.0,True
+clusters,60 / HOUST / 0.95,4,0.798,0.798,True
+clusters,60 / HOUST / 0.95,5,0.660,0.660,True
+clusters,60 / HOUST / 0.95,6,0.0,0.0,True
+clusters,60 / HOUST / 0.95,7,0.3,0.3,True
+clusters,60 / HOUST / 0.95,8,1.3,1.3,True
+clusters,60 / HOUST / 0.95,9,0.0,0.0,True
+clusters,60 / PAYEMS / 0.99,4,0.950,0.950,True
+clusters,60 / PAYEMS / 0.99,5,0.910,0.910,True
+clusters,60 / PAYEMS / 0.99,6,0.7,0.7,True
+clusters,60 / PAYEMS / 0.99,7,13.7,13.7,True
+clusters,60 / PAYEMS / 0.99,8,15.5,15.5,True
+clusters,60 / PAYEMS / 0.99,9,0.7,0.7,True
+clusters,60 / PAYEMS / 0.95,4,0.828,0.828,True
+clusters,60 / PAYEMS / 0.95,5,0.705,0.705,True
+clusters,60 / PAYEMS / 0.95,6,0.0,0.0,True
+clusters,60 / PAYEMS / 0.95,7,0.3,0.3,True
+clusters,60 / PAYEMS / 0.95,8,0.1,0.1,True
+clusters,60 / PAYEMS / 0.95,9,0.0,0.0,True
+clusters,120 / HOUST / 0.99,4,0.970,0.970,True
+clusters,120 / HOUST / 0.99,5,0.946,0.946,True
+clusters,120 / HOUST / 0.99,6,10.6,10.6,True
+clusters,120 / HOUST / 0.99,7,38.3,38.3,True
+clusters,120 / HOUST / 0.99,8,18.3,18.3,True
+clusters,120 / HOUST / 0.99,9,7.2,7.2,True
+clusters,120 / HOUST / 0.95,4,0.887,0.887,True
+clusters,120 / HOUST / 0.95,5,0.805,0.805,True
+clusters,120 / HOUST / 0.95,6,0.0,0.0,True
+clusters,120 / HOUST / 0.95,7,0.6,0.6,True
+clusters,120 / HOUST / 0.95,8,1.2,1.2,True
+clusters,120 / HOUST / 0.95,9,0.0,0.0,True
+clusters,120 / PAYEMS / 0.99,4,0.948,0.948,True
+clusters,120 / PAYEMS / 0.99,5,0.904,0.904,True
+clusters,120 / PAYEMS / 0.99,6,9.1,9.1,True
+clusters,120 / PAYEMS / 0.99,7,16.7,16.7,True
+clusters,120 / PAYEMS / 0.99,8,15.7,15.7,True
+clusters,120 / PAYEMS / 0.99,9,9.1,9.1,True
+clusters,120 / PAYEMS / 0.95,4,0.817,0.817,True
+clusters,120 / PAYEMS / 0.95,5,0.692,0.692,True
+clusters,120 / PAYEMS / 0.95,6,0.0,0.0,True
+clusters,120 / PAYEMS / 0.95,7,0.2,0.2,True
+clusters,120 / PAYEMS / 0.95,8,0.1,0.1,True
+clusters,120 / PAYEMS / 0.95,9,0.0,0.0,True
+cluster-sensitivity,60 / PAYEMS,3,+4.92,+4.92,True
+cluster-sensitivity,60 / PAYEMS,4,+0.88,+0.88,True
+cluster-sensitivity,60 / PAYEMS,5,-0.28,-0.28,True
+cluster-sensitivity,60 / PAYEMS,6,+0.62,+0.62,True
+cluster-sensitivity,60 / PAYEMS,7,+0.97,+0.97,True
+cluster-sensitivity,60 / HOUST,3,+5.25,+5.25,True
+cluster-sensitivity,60 / HOUST,4,+1.56,+1.56,True
+cluster-sensitivity,60 / HOUST,5,-0.08,-0.08,True
+cluster-sensitivity,60 / HOUST,6,+1.31,+1.31,True
+cluster-sensitivity,60 / HOUST,7,+1.36,+1.36,True
+cluster-sensitivity,120 / PAYEMS,3,+5.16,+5.16,True
+cluster-sensitivity,120 / PAYEMS,4,+0.41,+0.41,True
+cluster-sensitivity,120 / PAYEMS,5,-0.19,-0.19,True
+cluster-sensitivity,120 / PAYEMS,6,+0.15,+0.15,True
+cluster-sensitivity,120 / PAYEMS,7,+0.36,+0.36,True
+cluster-sensitivity,120 / HOUST,3,+8.18,+8.18,True
+cluster-sensitivity,120 / HOUST,4,+4.50,+4.50,True
+cluster-sensitivity,120 / HOUST,5,+0.56,+0.56,True
+cluster-sensitivity,120 / HOUST,6,+4.23,+4.23,True
+cluster-sensitivity,120 / HOUST,7,+4.05,+4.05,True
+sim,$p_2=3$ / 100,3,0.94,0.94,True
+sim,$p_2=3$ / 100,4,0.97,0.97,True
+sim,$p_2=3$ / 100,5,0.94,0.94,True
+sim,$p_2=3$ / 100,6,0.97,0.97,True
+sim,$p_2=3$ / 100,8,1.005,1.005,True
+sim,$p_2=3$ / 100,9,1.005,1.005,True
+sim,$p_2=3$ / 100,10,1.005,1.005,True
+sim,$p_2=3$ / 300,3,0.99,0.99,True
+sim,$p_2=3$ / 300,4,1.00,1.00,True
+sim,$p_2=3$ / 300,5,1.00,1.00,True
+sim,$p_2=3$ / 300,6,1.00,1.00,True
+sim,$p_2=3$ / 300,8,1.000,1.000,True
+sim,$p_2=3$ / 300,9,0.999,0.999,True
+sim,$p_2=3$ / 300,10,0.998,0.998,True
+sim,$p_2=10$ / 100,3,0.88,0.88,True
+sim,$p_2=10$ / 100,4,0.92,0.92,True
+sim,$p_2=10$ / 100,5,0.22,0.22,True
+sim,$p_2=10$ / 100,6,0.92,0.92,True
+sim,$p_2=10$ / 100,8,0.995,0.995,True
+sim,$p_2=10$ / 100,9,1.013,1.013,True
+sim,$p_2=10$ / 100,10,0.996,0.996,True
+sim,$p_2=10$ / 300,3,0.98,0.98,True
+sim,$p_2=10$ / 300,4,0.99,0.99,True
+sim,$p_2=10$ / 300,5,0.10,0.10,True
+sim,$p_2=10$ / 300,6,1.00,1.00,True
+sim,$p_2=10$ / 300,8,1.003,1.003,True
+sim,$p_2=10$ / 300,9,1.009,1.009,True
+sim,$p_2=10$ / 300,10,0.999,0.999,True
+sim,$p_2=20$ / 100,3,0.85,0.85,True
+sim,$p_2=20$ / 100,4,0.92,0.92,True
+sim,$p_2=20$ / 100,5,0.04,0.04,True
+sim,$p_2=20$ / 100,6,0.92,0.92,True
+sim,$p_2=20$ / 100,8,0.999,0.999,True
+sim,$p_2=20$ / 100,9,1.018,1.018,True
+sim,$p_2=20$ / 100,10,0.996,0.996,True
+sim,$p_2=20$ / 300,3,0.98,0.98,True
+sim,$p_2=20$ / 300,4,1.00,1.00,True
+sim,$p_2=20$ / 300,5,0.00,0.00,True
+sim,$p_2=20$ / 300,6,1.00,1.00,True
+sim,$p_2=20$ / 300,8,0.999,0.999,True
+sim,$p_2=20$ / 300,9,1.003,1.003,True
+sim,$p_2=20$ / 300,10,0.990,0.990,True
+sim,$p_2=40$ / 100,3,0.80,0.80,True
+sim,$p_2=40$ / 100,4,0.90,0.90,True
+sim,$p_2=40$ / 100,5,0.01,0.01,True
+sim,$p_2=40$ / 100,6,0.94,0.94,True
+sim,$p_2=40$ / 100,8,0.995,0.995,True
+sim,$p_2=40$ / 100,9,1.011,1.011,True
+sim,$p_2=40$ / 100,10,0.985,0.985,True
+sim,$p_2=40$ / 300,3,0.98,0.98,True
+sim,$p_2=40$ / 300,4,1.00,1.00,True
+sim,$p_2=40$ / 300,5,0.00,0.00,True
+sim,$p_2=40$ / 300,6,0.99,0.99,True
+sim,$p_2=40$ / 300,8,1.001,1.001,True
+sim,$p_2=40$ / 300,9,0.999,0.999,True
+sim,$p_2=40$ / 300,10,0.995,0.995,True
+sim,$a=0.5$ / 60,3,0.12,0.12,True
+sim,$a=0.5$ / 60,4,0.17,0.17,True
+sim,$a=0.5$ / 60,5,0.00,0.00,True
+sim,$a=0.5$ / 60,6,0.02,0.02,True
+sim,$a=0.5$ / 60,8,0.994,0.994,True
+sim,$a=0.5$ / 60,9,0.976,0.976,True
+sim,$a=0.5$ / 60,10,0.979,0.979,True
+sim,$a=0.5$ / 100,3,0.07,0.07,True
+sim,$a=0.5$ / 100,4,0.07,0.07,True
+sim,$a=0.5$ / 100,5,0.00,0.00,True
+sim,$a=0.5$ / 100,6,0.00,0.00,True
+sim,$a=0.5$ / 100,8,0.994,0.994,True
+sim,$a=0.5$ / 100,9,0.983,0.983,True
+sim,$a=0.5$ / 100,10,0.991,0.991,True
+sim,$a=0.5$ / 300,3,0.03,0.03,True
+sim,$a=0.5$ / 300,4,0.01,0.01,True
+sim,$a=0.5$ / 300,5,0.00,0.00,True
+sim,$a=0.5$ / 300,6,0.00,0.00,True
+sim,$a=0.5$ / 300,8,1.001,1.001,True
+sim,$a=0.5$ / 300,9,1.001,1.001,True
+sim,$a=0.5$ / 300,10,0.999,0.999,True
+sim,$a=1.0$ / 60,3,0.81,0.81,True
+sim,$a=1.0$ / 60,4,0.92,0.92,True
+sim,$a=1.0$ / 60,5,0.01,0.01,True
+sim,$a=1.0$ / 60,6,0.34,0.34,True
+sim,$a=1.0$ / 60,8,0.986,0.986,True
+sim,$a=1.0$ / 60,9,1.013,1.013,True
+sim,$a=1.0$ / 60,10,1.014,1.014,True
+sim,$a=1.0$ / 100,3,0.92,0.92,True
+sim,$a=1.0$ / 100,4,0.98,0.98,True
+sim,$a=1.0$ / 100,5,0.00,0.00,True
+sim,$a=1.0$ / 100,6,0.56,0.56,True
+sim,$a=1.0$ / 100,8,1.003,1.003,True
+sim,$a=1.0$ / 100,9,0.990,0.990,True
+sim,$a=1.0$ / 100,10,1.007,1.007,True
+sim,$a=1.0$ / 300,3,1.00,1.00,True
+sim,$a=1.0$ / 300,4,1.00,1.00,True
+sim,$a=1.0$ / 300,5,0.00,0.00,True
+sim,$a=1.0$ / 300,6,0.99,0.99,True
+sim,$a=1.0$ / 300,8,1.000,1.000,True
+sim,$a=1.0$ / 300,9,0.992,0.992,True
+sim,$a=1.0$ / 300,10,0.999,0.999,True
+sim,$a=1.3$ / 60,3,0.98,0.98,True
+sim,$a=1.3$ / 60,4,0.99,0.99,True
+sim,$a=1.3$ / 60,5,0.05,0.05,True
+sim,$a=1.3$ / 60,6,0.73,0.73,True
+sim,$a=1.3$ / 60,8,1.001,1.001,True
+sim,$a=1.3$ / 60,9,1.067,1.067,True
+sim,$a=1.3$ / 60,10,1.021,1.021,True
+sim,$a=1.3$ / 100,3,1.00,1.00,True
+sim,$a=1.3$ / 100,4,1.00,1.00,True
+sim,$a=1.3$ / 100,5,0.01,0.01,True
+sim,$a=1.3$ / 100,6,0.98,0.98,True
+sim,$a=1.3$ / 100,8,1.000,1.000,True
+sim,$a=1.3$ / 100,9,1.024,1.024,True
+sim,$a=1.3$ / 100,10,1.000,1.000,True
+sim,$a=1.3$ / 300,3,1.00,1.00,True
+sim,$a=1.3$ / 300,4,1.00,1.00,True
+sim,$a=1.3$ / 300,5,0.00,0.00,True
+sim,$a=1.3$ / 300,6,1.00,1.00,True
+sim,$a=1.3$ / 300,8,1.000,1.000,True
+sim,$a=1.3$ / 300,9,0.995,0.995,True
+sim,$a=1.3$ / 300,10,1.000,1.000,True
+sim,$\lambda=0.6$ / 100,8,1.007,1.007,True
+sim,$\lambda=0.6$ / 100,9,0.989,0.989,True
+sim,$\lambda=0.6$ / 100,10,0.997,0.997,True
+sim,$\lambda=0.6$ / 300,8,1.000,1.000,True
+sim,$\lambda=0.6$ / 300,9,0.994,0.994,True
+sim,$\lambda=0.6$ / 300,10,0.998,0.998,True
+sim,$\lambda=0.85$ / 100,8,0.989,0.989,True
+sim,$\lambda=0.85$ / 100,9,0.979,0.979,True
+sim,$\lambda=0.85$ / 100,10,0.975,0.975,True
+sim,$\lambda=0.85$ / 300,8,0.997,0.997,True
+sim,$\lambda=0.85$ / 300,9,0.996,0.996,True
+sim,$\lambda=0.85$ / 300,10,0.998,0.998,True
+headline,Inflation / 60,3,0.245,0.245,True
+headline,Inflation / 60,4,0.201,0.201,True
+headline,Inflation / 60,5,0.227,0.227,True
+headline,Inflation / 60,6,0.306,0.306,True
+headline,Inflation / 60,7,0.20,0.20,True
+headline,Inflation / 60,8,0.27,0.27,True
+headline,Inflation / 60,9,0.26,0.26,True
+headline,Inflation / 60,10,0.11,0.11,True
+headline,Inflation / 60,11,1.29$^*$,1.29$^*$,True
+headline,Inflation / 60,12,1.32$^*$,1.32$^*$,True
+headline,Inflation / 60,13,1.36$^*$,1.36$^*$,True
+headline,Inflation / 60,14,1.15$^*$,1.15$^*$,True
+headline,Inflation / 60,15,1.08,1.08,True
+headline,Inflation / 60,16,1.08,1.08,True
+headline,Inflation / 84,3,0.205,0.205,True
+headline,Inflation / 84,4,0.107,0.107,True
+headline,Inflation / 84,5,0.107,0.107,True
+headline,Inflation / 84,6,0.231,0.231,True
+headline,Inflation / 84,11,1.27$^*$,1.27$^*$,True
+headline,Inflation / 84,12,1.29$^*$,1.29$^*$,True
+headline,Inflation / 84,13,1.36$^*$,1.36$^*$,True
+headline,Inflation / 84,14,1.12,1.12,True
+headline,Inflation / 84,15,1.08,1.08,True
+headline,Inflation / 84,16,1.13,1.13,True
+headline,Inflation / 96,3,0.185,0.185,True
+headline,Inflation / 96,4,0.082,0.082,True
+headline,Inflation / 96,5,0.109,0.109,True
+headline,Inflation / 96,6,0.227,0.227,True
+headline,Inflation / 96,11,1.35$^*$,1.35$^*$,True
+headline,Inflation / 96,12,1.34$^*$,1.34$^*$,True
+headline,Inflation / 96,13,1.41$^*$,1.41$^*$,True
+headline,Inflation / 96,14,1.14,1.14,True
+headline,Inflation / 96,15,1.12,1.12,True
+headline,Inflation / 96,16,1.07,1.07,True
+headline,Inflation / 120,3,0.139,0.139,True
+headline,Inflation / 120,4,0.115,0.115,True
+headline,Inflation / 120,5,0.097,0.097,True
+headline,Inflation / 120,6,0.135,0.135,True
+headline,Inflation / 120,7,0.23,0.23,True
+headline,Inflation / 120,8,0.42,0.42,True
+headline,Inflation / 120,9,0.40,0.40,True
+headline,Inflation / 120,10,0.31,0.31,True
+headline,Inflation / 120,11,1.35$^*$,1.35$^*$,True
+headline,Inflation / 120,12,1.28$^*$,1.28$^*$,True
+headline,Inflation / 120,13,1.33$^*$,1.33$^*$,True
+headline,Inflation / 120,14,1.13,1.13,True
+headline,Inflation / 120,15,1.13,1.13,True
+headline,Inflation / 120,16,1.07,1.07,True
+headline,Ind.\ production / 60,3,0.236,0.236,True
+headline,Ind.\ production / 60,4,0.214,0.214,True
+headline,Ind.\ production / 60,5,0.214,0.214,True
+headline,Ind.\ production / 60,6,0.342,0.342,True
+headline,Ind.\ production / 60,7,0.18,0.18,True
+headline,Ind.\ production / 60,8,0.24,0.24,True
+headline,Ind.\ production / 60,9,0.26,0.26,True
+headline,Ind.\ production / 60,10,0.13,0.13,True
+headline,Ind.\ production / 60,11,1.18,1.18,True
+headline,Ind.\ production / 60,12,1.42$^*$,1.42$^*$,True
+headline,Ind.\ production / 60,13,1.43$^*$,1.43$^*$,True
+headline,Ind.\ production / 60,14,1.08,1.08,True
+headline,Ind.\ production / 60,15,1.13,1.13,True
+headline,Ind.\ production / 60,16,0.92,0.92,True
+headline,Ind.\ production / 84,3,0.244,0.244,True
+headline,Ind.\ production / 84,4,0.162,0.162,True
+headline,Ind.\ production / 84,5,0.124,0.124,True
+headline,Ind.\ production / 84,6,0.222,0.222,True
+headline,Ind.\ production / 84,11,1.27,1.27,True
+headline,Ind.\ production / 84,12,1.35$^*$,1.35$^*$,True
+headline,Ind.\ production / 84,13,1.31$^*$,1.31$^*$,True
+headline,Ind.\ production / 84,14,0.96,0.96,True
+headline,Ind.\ production / 84,15,0.96,0.96,True
+headline,Ind.\ production / 84,16,0.84,0.84,True
+headline,Ind.\ production / 96,3,0.256,0.256,True
+headline,Ind.\ production / 96,4,0.154,0.154,True
+headline,Ind.\ production / 96,5,0.142,0.142,True
+headline,Ind.\ production / 96,6,0.204,0.204,True
+headline,Ind.\ production / 96,11,1.30,1.30,True
+headline,Ind.\ production / 96,12,1.57$^*$,1.57$^*$,True
+headline,Ind.\ production / 96,13,1.51$^*$,1.51$^*$,True
+headline,Ind.\ production / 96,14,1.06,1.06,True
+headline,Ind.\ production / 96,15,0.99,0.99,True
+headline,Ind.\ production / 96,16,0.86,0.86,True
+headline,Ind.\ production / 120,3,0.206,0.206,True
+headline,Ind.\ production / 120,4,0.148,0.148,True
+headline,Ind.\ production / 120,5,0.110,0.110,True
+headline,Ind.\ production / 120,6,0.152,0.152,True
+headline,Ind.\ production / 120,7,0.16,0.16,True
+headline,Ind.\ production / 120,8,0.23,0.23,True
+headline,Ind.\ production / 120,9,0.29,0.29,True
+headline,Ind.\ production / 120,10,0.15,0.15,True
+headline,Ind.\ production / 120,11,1.25,1.25,True
+headline,Ind.\ production / 120,12,1.36$^*$,1.36$^*$,True
+headline,Ind.\ production / 120,13,1.36$^*$,1.36$^*$,True
+headline,Ind.\ production / 120,14,0.86,0.86,True
+headline,Ind.\ production / 120,15,0.94,0.94,True
+headline,Ind.\ production / 120,16,0.83,0.83,True
+realtime,Inflation / 60,3,0.263,0.263,True
+realtime,Inflation / 60,4,0.300,0.300,True
+realtime,Inflation / 60,5,0.316,0.316,True
+realtime,Inflation / 60,6,0.415,0.415,True
+realtime,Inflation / 60,7,1.30 / 1.29,1.30 / 1.29,True
+realtime,Inflation / 60,8,1.37 / 1.36,1.37 / 1.36,True
+realtime,Inflation / 60,9,1.34 / 1.32,1.34 / 1.32,True
+realtime,Inflation / 60,10,1.20 / 1.18,1.20 / 1.18,True
+realtime,Inflation / 120,3,0.245,0.245,True
+realtime,Inflation / 120,4,0.183,0.183,True
+realtime,Inflation / 120,5,0.204,0.204,True
+realtime,Inflation / 120,6,0.260,0.260,True
+realtime,Inflation / 120,7,1.35 / 1.32,1.35 / 1.32,True
+realtime,Inflation / 120,8,1.34 / 1.28,1.34 / 1.28,True
+realtime,Inflation / 120,9,1.25 / 1.22,1.25 / 1.22,True
+realtime,Inflation / 120,10,1.16 / 1.15,1.16 / 1.15,True
+realtime,Ind.\ production / 60,3,0.273,0.273,True
+realtime,Ind.\ production / 60,4,0.322,0.322,True
+realtime,Ind.\ production / 60,5,0.227,0.227,True
+realtime,Ind.\ production / 60,6,0.356,0.356,True
+realtime,Ind.\ production / 60,7,1.45 / 1.54,1.45 / 1.54,True
+realtime,Ind.\ production / 60,8,1.44 / 1.48,1.44 / 1.48,True
+realtime,Ind.\ production / 60,9,1.69 / 1.90,1.69 / 1.90,True
+realtime,Ind.\ production / 60,10,1.88 / 2.12,1.88 / 2.12,True
+realtime,Ind.\ production / 120,3,0.150,0.150,True
+realtime,Ind.\ production / 120,4,0.184,0.184,True
+realtime,Ind.\ production / 120,5,0.172,0.172,True
+realtime,Ind.\ production / 120,6,0.288,0.288,True
+realtime,Ind.\ production / 120,7,1.30 / 1.34,1.30 / 1.34,True
+realtime,Ind.\ production / 120,8,1.12 / 1.18,1.12 / 1.18,True
+realtime,Ind.\ production / 120,9,1.19 / 1.29,1.19 / 1.29,True
+realtime,Ind.\ production / 120,10,1.27 / 1.38,1.27 / 1.38,True

@@ -1,0 +1,20 @@
+\begin{table}[H]\centering\small
+\caption{Industrial production and CPI inflation, forecast months 1985--2026. Share of months in which the root changes; mean bootstrap agreement $\bar q$ of the reported root (199 moving-block bootstrap samples, 60- and 120-month windows); MSFE relative to an autoregression with BIC lag selection, excluding March--December 2020, for pruned trees, univariate forecasts from the root and the lasso. $^*$: Diebold--Mariano statistic against the autoregression above 1.96 in absolute value, Newey--West standard errors with 4 lags.}\label{tab:headline}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccccccccccc}\toprule
+ & & \multicolumn{4}{c}{Share of months the root changes} & \multicolumn{4}{c}{Bootstrap agreement $\bar q$} & \multicolumn{6}{c}{MSFE relative to AR} \\\cmidrule(lr){3-6}\cmidrule(lr){7-10}\cmidrule(lr){11-16}
+ & & & & & & & & & & \multicolumn{3}{c}{Tree} & \multicolumn{2}{c}{Univariate (selected rules)} & \\\cmidrule(lr){11-13}\cmidrule(lr){14-15}
+Target & $n$ & CART & Marg. & NCI & Filt. & CART & Marg. & NCI & Filt. & Marg. & NCI & Filt. & Marg. & Filt. & Lasso \\\midrule
+Inflation & 60 & 0.245 & 0.201 & 0.227 & 0.306 & 0.20 & 0.27 & 0.26 & 0.11 & 1.29$^*$ & 1.32$^*$ & 1.36$^*$ & 1.15$^*$ & 1.08 & 1.08 \\
+Inflation & 84 & 0.205 & 0.107 & 0.107 & 0.231 & -- & -- & -- & -- & 1.27$^*$ & 1.29$^*$ & 1.36$^*$ & 1.12 & 1.08 & 1.13 \\
+Inflation & 96 & 0.185 & 0.082 & 0.109 & 0.227 & -- & -- & -- & -- & 1.35$^*$ & 1.34$^*$ & 1.41$^*$ & 1.14 & 1.12 & 1.07 \\
+Inflation & 120 & 0.139 & 0.115 & 0.097 & 0.135 & 0.23 & 0.42 & 0.40 & 0.31 & 1.35$^*$ & 1.28$^*$ & 1.33$^*$ & 1.13 & 1.13 & 1.07 \\
+\addlinespace
+Ind.\ production & 60 & 0.236 & 0.214 & 0.214 & 0.342 & 0.18 & 0.24 & 0.26 & 0.13 & 1.18 & 1.42$^*$ & 1.43$^*$ & 1.08 & 1.13 & 0.92 \\
+Ind.\ production & 84 & 0.244 & 0.162 & 0.124 & 0.222 & -- & -- & -- & -- & 1.27 & 1.35$^*$ & 1.31$^*$ & 0.96 & 0.96 & 0.84 \\
+Ind.\ production & 96 & 0.256 & 0.154 & 0.142 & 0.204 & -- & -- & -- & -- & 1.30 & 1.57$^*$ & 1.51$^*$ & 1.06 & 0.99 & 0.86 \\
+Ind.\ production & 120 & 0.206 & 0.148 & 0.110 & 0.152 & 0.16 & 0.23 & 0.29 & 0.15 & 1.25 & 1.36$^*$ & 1.36$^*$ & 0.86 & 0.94 & 0.83 \\
+\bottomrule\end{tabular}
+
+}
+\end{table}

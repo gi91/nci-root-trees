@@ -1,0 +1,156 @@
+\begin{table}[htbp]\centering\small
+\caption{Controlled experiment. Share of replications selecting a member of the stronger block. The exact and near-copy designs add ten proxies for one predictor in the weaker block. Across 1,000 replications per design, NCI-D and Filtered-D apply exact deduplication before their respective rankings.}
+\label{tab:sim-copies}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{rrlrrrrrrr}\toprule
+$n$ & AR coef. & Design & CART & Marginal & NCI & NCI-D & Filtered & Filtered-D & Balanced \\\midrule
+60 & 0.0 & Original & 0.924 & 0.943 & 0.914 & 0.914 & 0.946 & 0.946 & 0.914 \\
+60 & 0.0 & Exact & 0.924 & 0.943 & 0.188 & 0.914 & 0.943 & 0.946 & 0.914 \\
+60 & 0.0 & Near & 0.905 & 0.936 & 0.174 & 0.174 & 0.937 & 0.937 & 0.911 \\
+60 & 0.5 & Original & 0.877 & 0.907 & 0.872 & 0.872 & 0.910 & 0.910 & 0.872 \\
+60 & 0.5 & Exact & 0.877 & 0.907 & 0.244 & 0.872 & 0.907 & 0.910 & 0.872 \\
+60 & 0.5 & Near & 0.861 & 0.898 & 0.227 & 0.227 & 0.899 & 0.899 & 0.849 \\
+120 & 0.0 & Original & 0.969 & 0.978 & 0.962 & 0.962 & 0.977 & 0.977 & 0.962 \\
+120 & 0.0 & Exact & 0.969 & 0.978 & 0.090 & 0.962 & 0.978 & 0.977 & 0.962 \\
+120 & 0.0 & Near & 0.961 & 0.977 & 0.083 & 0.083 & 0.978 & 0.978 & 0.964 \\
+120 & 0.5 & Original & 0.950 & 0.965 & 0.941 & 0.941 & 0.964 & 0.964 & 0.941 \\
+120 & 0.5 & Exact & 0.950 & 0.965 & 0.142 & 0.941 & 0.965 & 0.964 & 0.941 \\
+120 & 0.5 & Near & 0.937 & 0.964 & 0.128 & 0.128 & 0.964 & 0.964 & 0.942 \\
+\bottomrule\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{One-split forecasts on unperturbed FRED-MD. Each root-change or MSE entry is a median across targets. MSE is relative to the marginal stump for the same target and window. The final column is the percentage of all target-origin forecasts for which every balanced group score vanishes. The earlier forecasts end in January 1985 and begin in 1964 for 60-month windows or 1969 for 120-month windows.}
+\label{tab:stumps}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrrrrrrr}\toprule
+ & & & \multicolumn{5}{c}{Share of root changes} & \multicolumn{5}{c}{Relative stump MSE} & Fallback \\\cmidrule(lr){4-8}\cmidrule(lr){9-13}
+Sample & $n$ & Targets & CART & Marg. & NCI & Filt. & Bal. & CART & Marg. & NCI & Filt. & Bal. & Bal. (\%) \\\midrule
+1985--2026 & 60 & 125 & 0.228 & 0.192 & 0.226 & 0.319 & 0.232 & 1.068 & 1.000 & 1.000 & 1.005 & 0.998 & 0.00 \\
+1985--2026 & 120 & 125 & 0.120 & 0.092 & 0.116 & 0.154 & 0.118 & 1.076 & 1.000 & 1.009 & 1.031 & 1.011 & 0.00 \\
+Earlier sample & 60 & 124 & 0.207 & 0.177 & 0.199 & 0.283 & 0.203 & 1.064 & 1.000 & 1.002 & 1.014 & 1.004 & 0.01 \\
+Earlier sample & 120 & 124 & 0.102 & 0.073 & 0.115 & 0.147 & 0.123 & 1.038 & 1.000 & 1.011 & 1.008 & 1.007 & 0.00 \\
+\bottomrule\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{Ten-copy FRED-MD experiments. An economic-group change is measured relative to the same rule fitted to the original panel. NCI-D and Filtered-D use exact deduplication. Near and noisier copies use calibration $\rho_0=0.99$ and $0.95$. The main clustering cutoff is $0.95$. The last columns give median target-level MSE ratios relative to each rule's unperturbed forecast.}
+\label{tab:fred-duplicates}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{rllrrrrrrrrr}\toprule
+ & & & \multicolumn{7}{c}{Group changes (\%)} & \multicolumn{2}{c}{MSE ratio} \\\cmidrule(lr){4-10}\cmidrule(lr){11-12}
+$n$ & Source & Copies & CART & Marg. & NCI & NCI-D & Filt. & Filt.-D & Bal. & NCI & Bal. \\\midrule
+60 & PAYEMS & Exact & 0.00 & 0.00 & 9.75 & 0.00 & 23.30 & 0.00 & 0.00 & 1.005 & 1.000 \\
+60 & PAYEMS & Near & 1.24 & 0.77 & 10.71 & 10.71 & 22.76 & 22.76 & 9.83 & 1.006 & 1.006 \\
+60 & PAYEMS & Noisier & 2.06 & 1.25 & 8.95 & 8.95 & 17.93 & 17.93 & 9.81 & 1.004 & 1.006 \\
+60 & HOUST & Exact & 0.00 & 0.00 & 10.43 & 0.00 & 20.77 & 0.00 & 0.00 & 1.001 & 1.000 \\
+60 & HOUST & Near & 1.58 & 0.81 & 11.44 & 11.44 & 20.76 & 20.76 & 9.88 & 1.005 & 1.002 \\
+60 & HOUST & Noisier & 2.75 & 1.65 & 9.94 & 9.94 & 18.35 & 18.35 & 11.01 & 1.004 & 1.003 \\
+120 & PAYEMS & Exact & 0.00 & 0.00 & 8.94 & 0.00 & 10.95 & 0.00 & 0.00 & 1.000 & 1.000 \\
+120 & PAYEMS & Near & 0.83 & 0.44 & 9.95 & 9.95 & 10.86 & 10.86 & 9.54 & 1.001 & 1.004 \\
+120 & PAYEMS & Noisier & 1.58 & 0.86 & 8.90 & 8.90 & 9.81 & 9.81 & 10.07 & 1.000 & 1.003 \\
+120 & HOUST & Exact & 0.00 & 0.00 & 9.22 & 0.00 & 9.10 & 0.00 & 0.00 & 1.002 & 1.000 \\
+120 & HOUST & Near & 0.89 & 0.53 & 9.91 & 9.91 & 8.69 & 8.69 & 5.41 & 1.003 & 1.002 \\
+120 & HOUST & Noisier & 1.52 & 1.07 & 9.21 & 9.21 & 7.60 & 7.60 & 10.48 & 1.003 & 1.007 \\
+\bottomrule\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{Clustering diagnostics for ten noisy copies at the main cutoff of 0.95. Correlations use normal scores. Each fitting sample is a forecast month and distinct usable set of training rows. The last four columns give the percentage of fits with all copies in the source cluster, the mean percentage of copies in that cluster, the percentage of fits in which the partition of the original columns changes, and the percentage with all copies in the source cluster and no change to the original partition.}
+\label{tab:clusters}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{r l r r r r r r r}\toprule
+ & & & \multicolumn{2}{c}{Median correlation} & \multicolumn{4}{c}{Share of fitting samples (\%)} \\\cmidrule(lr){4-5}\cmidrule(lr){6-9}
+$n$ & Source & $\rho_0$ & Copy--source & Copy--copy & All with source & Copy share & Partition changes & Both conditions \\\midrule
+60 & HOUST & 0.99 & 0.940 & 0.894 & 1.4 & 13.9 & 7.9 & 1.0 \\
+60 & HOUST & 0.95 & 0.798 & 0.660 & 0.0 & 0.3 & 1.3 & 0.0 \\
+60 & PAYEMS & 0.99 & 0.950 & 0.910 & 0.7 & 13.7 & 15.5 & 0.7 \\
+60 & PAYEMS & 0.95 & 0.828 & 0.705 & 0.0 & 0.3 & 0.1 & 0.0 \\
+120 & HOUST & 0.99 & 0.970 & 0.946 & 10.6 & 38.3 & 18.3 & 7.2 \\
+120 & HOUST & 0.95 & 0.887 & 0.805 & 0.0 & 0.6 & 1.2 & 0.0 \\
+120 & PAYEMS & 0.99 & 0.948 & 0.904 & 9.1 & 16.7 & 15.7 & 9.1 \\
+120 & PAYEMS & 0.95 & 0.817 & 0.692 & 0.0 & 0.2 & 0.1 & 0.0 \\
+\bottomrule\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{Percentage-point difference in economic-group change rates, NCI-D minus the balanced rule, with ten near copies at nominal $\rho_0=0.99$. Each column uses the matching cutoff on the original and augmented panels. Positive entries indicate fewer changes under balancing.}
+\label{tab:cluster-sensitivity}
+\begin{tabular}{rlrrrrr}\toprule
+ & & \multicolumn{3}{c}{Original seed, by cutoff} & \multicolumn{2}{c}{Other seeds, cutoff .95} \\\cmidrule(lr){3-5}\cmidrule(lr){6-7}
+$n$ & Source & .90 & .95 & .98 & 20261217 & 20261227 \\\midrule
+60 & PAYEMS & +4.92 & +0.88 & -0.28 & +0.62 & +0.97 \\
+60 & HOUST & +5.25 & +1.56 & -0.08 & +1.31 & +1.36 \\
+120 & PAYEMS & +5.16 & +0.41 & -0.19 & +0.15 & +0.36 \\
+120 & HOUST & +8.18 & +4.50 & +0.56 & +4.23 & +4.05 \\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[H]\centering\small
+\caption{Simulations with blocks, an isolated predictor and a nonlinear outcome, 200 replications per cell and 5{,}000 test observations. Share of roots in the informative block or equal to the isolated predictor, and test MSE of the pruned tree relative to CART.}\label{tab:sim}
+\begin{tabular}{llcccccccc}\toprule
+ & & \multicolumn{4}{c}{Share of roots in target set} & & \multicolumn{3}{c}{Test MSE relative to CART} \\\cmidrule(lr){3-6}\cmidrule(lr){8-10}
+Design & $n$ & CART & Marginal & NCI & Filtered & & Marginal & NCI & Filtered \\\midrule
+\multicolumn{10}{l}{\emph{Blocks: root in the informative block of three predictors}}\\
+$p_2=3$ & 100 & 0.94 & 0.97 & 0.94 & 0.97 &  & 1.005 & 1.005 & 1.005 \\
+$p_2=3$ & 300 & 0.99 & 1.00 & 1.00 & 1.00 &  & 1.000 & 0.999 & 0.998 \\
+$p_2=10$ & 100 & 0.88 & 0.92 & 0.22 & 0.92 &  & 0.995 & 1.013 & 0.996 \\
+$p_2=10$ & 300 & 0.98 & 0.99 & 0.10 & 1.00 &  & 1.003 & 1.009 & 0.999 \\
+$p_2=20$ & 100 & 0.85 & 0.92 & 0.04 & 0.92 &  & 0.999 & 1.018 & 0.996 \\
+$p_2=20$ & 300 & 0.98 & 1.00 & 0.00 & 1.00 &  & 0.999 & 1.003 & 0.990 \\
+$p_2=40$ & 100 & 0.80 & 0.90 & 0.01 & 0.94 &  & 0.995 & 1.011 & 0.985 \\
+$p_2=40$ & 300 & 0.98 & 1.00 & 0.00 & 0.99 &  & 1.001 & 0.999 & 0.995 \\
+\addlinespace\multicolumn{10}{l}{\emph{Isolated predictor: root equal to $x_{31}$}}\\
+$a=0.5$ & 60 & 0.12 & 0.17 & 0.00 & 0.02 &  & 0.994 & 0.976 & 0.979 \\
+$a=0.5$ & 100 & 0.07 & 0.07 & 0.00 & 0.00 &  & 0.994 & 0.983 & 0.991 \\
+$a=0.5$ & 300 & 0.03 & 0.01 & 0.00 & 0.00 &  & 1.001 & 1.001 & 0.999 \\
+$a=1.0$ & 60 & 0.81 & 0.92 & 0.01 & 0.34 &  & 0.986 & 1.013 & 1.014 \\
+$a=1.0$ & 100 & 0.92 & 0.98 & 0.00 & 0.56 &  & 1.003 & 0.990 & 1.007 \\
+$a=1.0$ & 300 & 1.00 & 1.00 & 0.00 & 0.99 &  & 1.000 & 0.992 & 0.999 \\
+$a=1.3$ & 60 & 0.98 & 0.99 & 0.05 & 0.73 &  & 1.001 & 1.067 & 1.021 \\
+$a=1.3$ & 100 & 1.00 & 1.00 & 0.01 & 0.98 &  & 1.000 & 1.024 & 1.000 \\
+$a=1.3$ & 300 & 1.00 & 1.00 & 0.00 & 1.00 &  & 1.000 & 0.995 & 1.000 \\
+\addlinespace\multicolumn{10}{l}{\emph{Nonlinear outcome}}\\
+$\lambda=0.6$ & 100 & -- & -- & -- & -- &  & 1.007 & 0.989 & 0.997 \\
+$\lambda=0.6$ & 300 & -- & -- & -- & -- &  & 1.000 & 0.994 & 0.998 \\
+$\lambda=0.85$ & 100 & -- & -- & -- & -- &  & 0.989 & 0.979 & 0.975 \\
+$\lambda=0.85$ & 300 & -- & -- & -- & -- &  & 0.997 & 0.996 & 0.998 \\
+\bottomrule\end{tabular}
+
+\end{table}
+
+\begin{table}[H]\centering\small
+\caption{Industrial production and CPI inflation, forecast months 1985--2026. Share of months in which the root changes; mean bootstrap agreement $\bar q$ of the reported root (199 moving-block bootstrap samples, 60- and 120-month windows); MSFE relative to an autoregression with BIC lag selection, excluding March--December 2020, for pruned trees, univariate forecasts from the root and the lasso. $^*$: Diebold--Mariano statistic against the autoregression above 1.96 in absolute value, Newey--West standard errors with 4 lags.}\label{tab:headline}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccccccccccc}\toprule
+ & & \multicolumn{4}{c}{Share of months the root changes} & \multicolumn{4}{c}{Bootstrap agreement $\bar q$} & \multicolumn{6}{c}{MSFE relative to AR} \\\cmidrule(lr){3-6}\cmidrule(lr){7-10}\cmidrule(lr){11-16}
+ & & & & & & & & & & \multicolumn{3}{c}{Tree} & \multicolumn{2}{c}{Univariate (selected rules)} & \\\cmidrule(lr){11-13}\cmidrule(lr){14-15}
+Target & $n$ & CART & Marg. & NCI & Filt. & CART & Marg. & NCI & Filt. & Marg. & NCI & Filt. & Marg. & Filt. & Lasso \\\midrule
+Inflation & 60 & 0.245 & 0.201 & 0.227 & 0.306 & 0.20 & 0.27 & 0.26 & 0.11 & 1.29$^*$ & 1.32$^*$ & 1.36$^*$ & 1.15$^*$ & 1.08 & 1.08 \\
+Inflation & 84 & 0.205 & 0.107 & 0.107 & 0.231 & -- & -- & -- & -- & 1.27$^*$ & 1.29$^*$ & 1.36$^*$ & 1.12 & 1.08 & 1.13 \\
+Inflation & 96 & 0.185 & 0.082 & 0.109 & 0.227 & -- & -- & -- & -- & 1.35$^*$ & 1.34$^*$ & 1.41$^*$ & 1.14 & 1.12 & 1.07 \\
+Inflation & 120 & 0.139 & 0.115 & 0.097 & 0.135 & 0.23 & 0.42 & 0.40 & 0.31 & 1.35$^*$ & 1.28$^*$ & 1.33$^*$ & 1.13 & 1.13 & 1.07 \\
+\addlinespace
+Ind.\ production & 60 & 0.236 & 0.214 & 0.214 & 0.342 & 0.18 & 0.24 & 0.26 & 0.13 & 1.18 & 1.42$^*$ & 1.43$^*$ & 1.08 & 1.13 & 0.92 \\
+Ind.\ production & 84 & 0.244 & 0.162 & 0.124 & 0.222 & -- & -- & -- & -- & 1.27 & 1.35$^*$ & 1.31$^*$ & 0.96 & 0.96 & 0.84 \\
+Ind.\ production & 96 & 0.256 & 0.154 & 0.142 & 0.204 & -- & -- & -- & -- & 1.30 & 1.57$^*$ & 1.51$^*$ & 1.06 & 0.99 & 0.86 \\
+Ind.\ production & 120 & 0.206 & 0.148 & 0.110 & 0.152 & 0.16 & 0.23 & 0.29 & 0.15 & 1.25 & 1.36$^*$ & 1.36$^*$ & 0.86 & 0.94 & 0.83 \\
+\bottomrule\end{tabular}
+
+}
+\end{table}
+
+\begin{table}[H]\centering\small
+\caption{Real-time evaluation with FRED-MD vintages, forecast months August 1999 to October 2026. Share of months in which the root changes, and MSFE of pruned trees relative to the autoregression, excluding March--December 2020, against final values (November 2026 vintage) and first releases.}\label{tab:realtime}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccccc}\toprule
+ & & \multicolumn{4}{c}{Share of months the root changes} & \multicolumn{4}{c}{Tree MSFE relative to AR (final / first release)} \\\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+Target & $n$ & CART & Marg. & NCI & Filt. & CART & Marg. & NCI & Filt. \\\midrule
+Inflation & 60 & 0.263 & 0.300 & 0.316 & 0.415 & 1.30 / 1.29 & 1.37 / 1.36 & 1.34 / 1.32 & 1.20 / 1.18 \\
+Inflation & 120 & 0.245 & 0.183 & 0.204 & 0.260 & 1.35 / 1.32 & 1.34 / 1.28 & 1.25 / 1.22 & 1.16 / 1.15 \\
+\addlinespace
+Ind.\ production & 60 & 0.273 & 0.322 & 0.227 & 0.356 & 1.45 / 1.54 & 1.44 / 1.48 & 1.69 / 1.90 & 1.88 / 2.12 \\
+Ind.\ production & 120 & 0.150 & 0.184 & 0.172 & 0.288 & 1.30 / 1.34 & 1.12 / 1.18 & 1.19 / 1.29 & 1.27 / 1.38 \\
+\bottomrule\end{tabular}}
+
+\end{table}

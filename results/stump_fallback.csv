@@ -1,0 +1,5 @@
+sample,window,forecasts,fallback_count,fallback_share
+historical,60,30893,3,9.710937752889003e-05
+historical,120,23632,0,0.0
+main,60,62464,0,0.0
+main,120,62464,0,0.0
