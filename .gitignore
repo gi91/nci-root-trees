@@ -4,5 +4,4 @@ regenerated/
 __pycache__/
 *.pyc
 .venv/
-.Rhistory
 .DS_Store
