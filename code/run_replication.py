@@ -47,6 +47,7 @@ def main():
     run('redundancy_simulation.py', output)
     run('stump_fredmd.py', november, output)
     run('redundancy_fredmd.py', november, output, '--jobs', args.jobs)
+    run('margin_pairs.py', november, output, '--jobs', args.jobs)
     table_options = []
     if args.appendix:
         appendix = output / 'appendix'

@@ -1,4 +1,4 @@
-"""Fill the eight LaTeX table templates from experiment outputs and check displayed values."""
+"""Fill the LaTeX table templates from experiment outputs and check displayed values."""
 
 import argparse
 import csv
@@ -115,6 +115,26 @@ def full_trees(cells, data, realtime):
     return values
 
 
+def margin(cells, data):
+    if cells[0] not in ('60', '120'):
+        return {}
+    row = data.loc[(int(cells[0]), cells[1], .99)]
+    return {2: f'{int(row.fits_with_structure)}/{int(row.fits)}', 3: f'{int(row.forecasts_with_structure):,}',
+            4: f'{int(row.certified_forecasts):,}', 5: f'{100 * row.certified_given_structure:.2f}',
+            6: f'{100 * row.certified_share_all:.2f}'}
+
+
+def natural_pairs(cells, data):
+    if cells[0] not in ('60', '120'):
+        return {}
+    block = data[(data.window == int(cells[0])) & (data.removed == cells[1])].set_index('method')
+    methods = ('Marginal', 'NCI-D', 'Balanced NCI')
+    values = {2: f'{block.median_train_abs_rho.iloc[0]:.3f}'}
+    values.update({i: f'{100 * block.loc[m, "group_switch_share"]:.2f}' for i, m in enumerate(methods, 3)})
+    values.update({i: f'{block.loc[m, "median_mse_one_over_both"]:.4f}' for i, m in enumerate(methods, 6)})
+    return values
+
+
 def render(template, name, fill, verification):
     rendered = []
     for line in template.splitlines():
@@ -150,6 +170,11 @@ def main():
                  'fred-duplicates': lambda cells: duplicates(cells, dup),
                  'clusters': lambda cells: clusters(cells, diagnostics),
                  'cluster-sensitivity': lambda cells: sensitivity(cells, sensitivity_data)}
+    if (args.results / 'margin_summary.csv').exists():
+        margins = read('margin_summary.csv', ['window', 'source', 'nominal_rho'])
+        pairs = pd.read_csv(args.results / 'natural_pairs_summary.csv')
+        renderers.update({'cluster-margin': lambda cells: margin(cells, margins),
+                          'fred-natural-pairs': lambda cells: natural_pairs(cells, pairs)})
     if args.appendix_results:
         extra = indexed(args.appendix_results, 'appendix_simulations.csv', ['design', 'parameter', 'n', 'method'])
         dimensions = ['target', 'window', 'method', 'evaluation', 'model']

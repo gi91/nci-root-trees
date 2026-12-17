@@ -1,0 +1,8 @@
+data/fred-md/2026/
+data/fred-md/*.zip
+regenerated/
+__pycache__/
+*.pyc
+.venv/
+.Rhistory
+.DS_Store

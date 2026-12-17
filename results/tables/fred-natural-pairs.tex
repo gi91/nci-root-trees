@@ -1,0 +1,17 @@
+\begin{table}[htbp]\centering\small
+\caption{Removing one of two similar FRED-MD predictors. The comparison uses 62,464 forecasts per row and keeps the outcome and forecast dates fixed. $|\hat\rho|$ is the median absolute normal-score correlation of the pair across the matched forecasts. Group changes are measured against the same rule fitted with both predictors. MSE entries are medians across the 125 targets of the ratio of MSE after removal to MSE with both predictors.}
+\label{tab:fred-natural-pairs}
+\begin{tabular}{rlrrrrrrr}\toprule
+$n$ & Removed & $|\hat\rho|$ & \multicolumn{3}{c}{Group changes (\%)} & \multicolumn{3}{c}{Median MSE ratio} \\
+ &  &  & Marg. & NCI-D & Bal. & Marg. & NCI-D & Bal. \\
+\midrule
+60 & HOUST & 0.884 & 0.19 & 1.74 & 1.69 & 1.0000 & 0.9999 & 0.9998 \\
+60 & PERMIT & 0.884 & 0.16 & 1.88 & 1.50 & 1.0000 & 1.0000 & 1.0000 \\
+60 & T10YFFM & 0.968 & 0.09 & 1.27 & 0.66 & 1.0000 & 1.0000 & 1.0000 \\
+60 & T5YFFM & 0.968 & 0.19 & 1.32 & 0.89 & 1.0000 & 1.0000 & 1.0000 \\
+120 & HOUST & 0.936 & 0.16 & 1.36 & 1.27 & 1.0000 & 1.0000 & 1.0000 \\
+120 & PERMIT & 0.936 & 0.07 & 1.16 & 0.67 & 1.0000 & 1.0000 & 1.0000 \\
+120 & T10YFFM & 0.975 & 0.05 & 0.77 & 0.42 & 1.0000 & 1.0000 & 1.0000 \\
+120 & T5YFFM & 0.975 & 0.04 & 0.83 & 0.63 & 1.0000 & 1.0000 & 1.0000 \\
+\bottomrule\end{tabular}
+\end{table}

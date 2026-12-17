@@ -154,3 +154,34 @@ Ind.\ production & 120 & 0.150 & 0.184 & 0.172 & 0.288 & 1.30 / 1.34 & 1.12 / 1.
 \bottomrule\end{tabular}}
 
 \end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{Coverage of the sufficient margin condition for ten near copies at $\rho_0=0.99$ and clustering cutoff $0.95$. A fit is a forecast month and distinct set of training rows. The last two columns give the percentage of forecasts certified among those satisfying the cluster requirements and among all 62,464 forecasts in each design, respectively.}
+\label{tab:cluster-margin}
+\begin{tabular}{rlrrrrr}\toprule
+$n$ & Source & Fits with structure & Eligible forecasts & Certified & Cond. (\%) & All (\%) \\
+\midrule
+60 & HOUST & 7/692 & 875 & 660 & 75.43 & 1.06 \\
+60 & PAYEMS & 5/692 & 620 & 487 & 78.55 & 0.78 \\
+120 & HOUST & 59/823 & 6,353 & 4,311 & 67.86 & 6.90 \\
+120 & PAYEMS & 75/823 & 4,836 & 3,488 & 72.13 & 5.58 \\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{Removing one of two similar FRED-MD predictors. The comparison uses 62,464 forecasts per row and keeps the outcome and forecast dates fixed. $|\hat\rho|$ is the median absolute normal-score correlation of the pair across the matched forecasts. Group changes are measured against the same rule fitted with both predictors. MSE entries are medians across the 125 targets of the ratio of MSE after removal to MSE with both predictors.}
+\label{tab:fred-natural-pairs}
+\begin{tabular}{rlrrrrrrr}\toprule
+$n$ & Removed & $|\hat\rho|$ & \multicolumn{3}{c}{Group changes (\%)} & \multicolumn{3}{c}{Median MSE ratio} \\
+ &  &  & Marg. & NCI-D & Bal. & Marg. & NCI-D & Bal. \\
+\midrule
+60 & HOUST & 0.884 & 0.19 & 1.74 & 1.69 & 1.0000 & 0.9999 & 0.9998 \\
+60 & PERMIT & 0.884 & 0.16 & 1.88 & 1.50 & 1.0000 & 1.0000 & 1.0000 \\
+60 & T10YFFM & 0.968 & 0.09 & 1.27 & 0.66 & 1.0000 & 1.0000 & 1.0000 \\
+60 & T5YFFM & 0.968 & 0.19 & 1.32 & 0.89 & 1.0000 & 1.0000 & 1.0000 \\
+120 & HOUST & 0.936 & 0.16 & 1.36 & 1.27 & 1.0000 & 1.0000 & 1.0000 \\
+120 & PERMIT & 0.936 & 0.07 & 1.16 & 0.67 & 1.0000 & 1.0000 & 1.0000 \\
+120 & T10YFFM & 0.975 & 0.05 & 0.77 & 0.42 & 1.0000 & 1.0000 & 1.0000 \\
+120 & T5YFFM & 0.975 & 0.04 & 0.83 & 0.63 & 1.0000 & 1.0000 & 1.0000 \\
+\bottomrule\end{tabular}
+\end{table}
